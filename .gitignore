@@ -1,0 +1,7 @@
+# plugin downloads
+lazy-lock.json.bak
+lazy-lock.json
+
+# OS junk
+.DS_Store
+Thumbs.db
